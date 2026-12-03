@@ -1,0 +1,19 @@
+# Im Repository einheitlich LF. Batch-Dateien brauchen im Arbeitsverzeichnis CRLF,
+# sonst arbeitet cmd.exe sie nicht zuverlaessig ab.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.py text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+
+*.wav binary
+*.mp3 binary
+*.m4a binary
+*.flac binary
+*.png binary

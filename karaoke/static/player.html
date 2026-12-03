@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karaoke – Player</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="player-body">
+  <div id="stage" class="stage">
+    <div class="stage-head">
+      <a class="btn ghost" href="/" title="Zur Bibliothek">← Bibliothek</a>
+      <span id="song-title" class="title"></span>
+      <span id="song-artist" class="muted"></span>
+      <span class="spacer"></span>
+      <a id="edit-link" class="btn ghost" href="#">Bearbeiten</a>
+    </div>
+
+    <div class="lyrics-area" id="lyrics-area">
+      <div id="countdown" class="countdown"></div>
+      <div id="line-current" class="lyric-line current"></div>
+      <div id="line-next" class="lyric-line next"></div>
+      <div id="message" class="stage-message">Lade Song …</div>
+    </div>
+
+    <div class="controls">
+      <div class="row">
+        <button id="play" class="primary play-btn" type="button" title="Abspielen / Pause (Leertaste)" disabled>▶</button>
+        <span id="time" class="time">0:00 / 0:00</span>
+        <input id="seek" class="seek" type="range" min="0" max="1" step="0.05" value="0" aria-label="Position" disabled>
+        <button id="fullscreen" type="button" title="Vollbild (F)">⛶ Vollbild</button>
+      </div>
+      <div class="row">
+        <div class="slider">
+          <label for="volume" style="margin:0">Lautstärke</label>
+          <input id="volume" type="range" min="0" max="100" step="1" value="100">
+          <output id="volume-out">100 %</output>
+        </div>
+        <div class="slider">
+          <label for="vocals" style="margin:0">Original-Gesang</label>
+          <input id="vocals" type="range" min="0" max="100" step="1" value="0">
+          <output id="vocals-out">aus</output>
+        </div>
+        <div class="slider">
+          <label for="offset" style="margin:0">Text-Versatz</label>
+          <input id="offset" type="range" min="-2" max="2" step="0.05" value="0">
+          <output id="offset-out">0,00 s</output>
+          <button id="offset-reset" class="tiny ghost" type="button" title="Versatz zurücksetzen">↺</button>
+        </div>
+        <span class="spacer"></span>
+        <span class="muted small">Leertaste: Start/Pause · ←/→: 5 s springen · ↑/↓: Lautstärke · F: Vollbild</span>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/static/player.js"></script>
+</body>
+</html>

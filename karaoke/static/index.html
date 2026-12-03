@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karaoke</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <h1><span class="logo">Karaoke</span></h1>
+      <span class="spacer"></span>
+      <span id="system-info" class="muted small"></span>
+    </header>
+
+    <div id="banner" class="banner hidden"></div>
+
+    <section style="margin-top:0">
+      <h2>Song hochladen</h2>
+      <form id="upload-form" class="card grid">
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Audiodatei auswählen">
+          <strong id="drop-title">Audiodatei hierher ziehen oder klicken</strong>
+          <span class="muted small">mp3, wav, flac oder m4a</span>
+          <input id="file" type="file" accept=".mp3,.wav,.flac,.m4a,audio/*" class="hidden">
+        </div>
+        <div id="url-row">
+          <label for="url">oder YouTube-Link einfügen</label>
+          <input id="url" type="text" inputmode="url" autocomplete="off" spellcheck="false"
+                 placeholder="https://www.youtube.com/watch?v=…">
+          <p id="url-hint" class="muted small" style="margin:6px 0 0">
+            Geladen wird nur die Tonspur eines einzelnen Videos. Bitte nur Inhalte verwenden, die du laden darfst.
+          </p>
+        </div>
+        <div class="grid cols-3">
+          <div><label for="title">Titel</label><input id="title" type="text" placeholder="aus dem Dateinamen"></div>
+          <div><label for="artist">Interpret (optional)</label><input id="artist" type="text"></div>
+          <div><label for="language">Sprache</label><select id="language"></select></div>
+        </div>
+        <label id="lookup-row" style="display:flex; gap:8px; align-items:flex-start; margin:0; color:var(--text)">
+          <input id="lookup" type="checkbox" checked style="margin-top:3px">
+          <span>Songtext online suchen (LRCLIB)
+            <span class="muted small" style="display:block">
+              Sendet Titel, Interpret und Songlänge an lrclib.net. Wird ein passender Text gefunden,
+              ersetzt er die eigene Texterkennung; sonst bleibt alles wie bisher.
+            </span>
+          </span>
+        </label>
+        <details>
+          <summary class="muted">Richtigen Songtext einfügen (optional)</summary>
+          <p class="muted small">
+            Mit eingefügtem Text wird dessen Wortlaut samt Zeilenumbrüchen übernommen und nur noch zeitlich
+            auf die Aufnahme ausgerichtet. Ohne Text erkennt die App den Text selbst.
+          </p>
+          <textarea id="lyrics" placeholder="Eine Zeile pro Gesangszeile"></textarea>
+        </details>
+        <div style="display:flex; gap:12px; align-items:center">
+          <button id="upload-button" class="primary" type="submit" disabled>Hochladen und verarbeiten</button>
+          <div id="upload-progress" class="bar hidden" style="flex:1"><i></i></div>
+          <span id="upload-message" class="small muted"></span>
+        </div>
+      </form>
+    </section>
+
+    <section id="jobs-section" class="hidden">
+      <h2>Verarbeitung</h2>
+      <div id="jobs"></div>
+    </section>
+
+    <section>
+      <h2>Bibliothek</h2>
+      <div id="library" class="library"></div>
+      <div id="library-empty" class="empty hidden">Noch keine fertigen Songs.</div>
+    </section>
+  </div>
+  <script type="module" src="/static/index.js"></script>
+</body>
+</html>

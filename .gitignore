@@ -1,0 +1,12 @@
+# Alles, was start.bat oder die App zur Laufzeit erzeugt
+.tools/
+.venv/
+models/
+data/
+data-fake/
+.env
+
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/

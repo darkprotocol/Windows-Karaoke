@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karaoke – Editor</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="editor-bar">
+    <div class="row">
+      <a class="btn ghost" href="/">← Bibliothek</a>
+      <strong id="heading">Editor</strong>
+      <span class="spacer"></span>
+      <span id="save-state" class="small muted"></span>
+      <a id="play-link" class="btn" href="#">▶ Zum Player</a>
+      <button id="save" class="primary" type="button" disabled>Speichern</button>
+    </div>
+    <div class="row">
+      <button id="play" type="button" disabled title="Leertaste">▶</button>
+      <span id="time" class="time">0:00.0</span>
+      <input id="seek" class="seek" type="range" min="0" max="1" step="0.05" value="0" aria-label="Position" disabled>
+      <label class="small" style="margin:0; display:flex; gap:6px; align-items:center">
+        <input id="with-vocals" type="checkbox" checked> Gesang hören
+      </label>
+      <label class="small" style="margin:0; display:flex; gap:6px; align-items:center">
+        <input id="follow" type="checkbox" checked> mitlaufen
+      </label>
+    </div>
+  </div>
+
+  <div class="page" style="padding-top:18px">
+    <div id="message" class="muted">Lade Song …</div>
+
+    <div id="meta" class="card grid cols-3 hidden" style="margin-bottom:18px">
+      <div><label for="title">Titel</label><input id="title" type="text"></div>
+      <div><label for="artist">Interpret</label><input id="artist" type="text"></div>
+      <div class="small muted" id="info" style="align-self:end"></div>
+    </div>
+
+    <p id="hint" class="small muted hidden">
+      Wort anklicken, um Text und Zeiten zu ändern. „jetzt“ übernimmt die aktuelle Abspielposition.
+      Mit ▶ vor einer Zeile springt die Wiedergabe dorthin.
+    </p>
+
+    <div id="lines"></div>
+
+    <div id="line-actions" class="hidden" style="margin:14px 0 26px">
+      <button id="add-line" type="button">+ Zeile an der Abspielposition einfügen</button>
+    </div>
+
+    <details id="reprocess" class="card hidden">
+      <summary>Neu verarbeiten</summary>
+      <p class="small muted">
+        Achtung: Eine Neuverarbeitung überschreibt den Text samt aller Änderungen aus diesem Editor.
+      </p>
+      <div class="grid">
+        <div style="max-width:320px"><label for="re-language">Sprache</label><select id="re-language"></select></div>
+        <div>
+          <label for="re-lyrics">Richtiger Songtext (leer lassen, um den erkannten Text zu verwenden)</label>
+          <textarea id="re-lyrics" placeholder="Eine Zeile pro Gesangszeile"></textarea>
+        </div>
+        <label id="re-lookup-row" class="small" style="display:flex; gap:8px; align-items:center; margin:0; color:var(--text)">
+          <input id="re-lookup" type="checkbox"> Songtext online suchen (LRCLIB), falls oben kein eigener Text steht
+        </label>
+        <div style="display:flex; gap:8px; flex-wrap:wrap">
+          <button id="re-text" type="button" title="Nutzt die vorhandene Texterkennung. Dauert mit eigenem Text nur Sekunden.">Text neu aufbereiten</button>
+          <button id="re-transcribe" type="button" title="Whisper läuft erneut, z. B. mit anderer Sprache.">Text neu erkennen</button>
+          <button id="re-full" type="button" title="Stimmtrennung, Erkennung und Aufbereitung von vorn.">Alles neu</button>
+        </div>
+        <div id="re-message" class="small"></div>
+      </div>
+    </details>
+  </div>
+
+  <div id="word-panel" class="word-panel hidden">
+    <div class="row">
+      <div class="field wide"><label for="w-text">Wort</label><input id="w-text" type="text"></div>
+      <div class="field"><label for="w-start">Start (s)</label><input id="w-start" type="number" step="0.01" min="0"></div>
+      <button id="w-start-now" class="tiny" type="button">Start = jetzt</button>
+      <div class="field"><label for="w-end">Ende (s)</label><input id="w-end" type="number" step="0.01" min="0"></div>
+      <button id="w-end-now" class="tiny" type="button">Ende = jetzt</button>
+      <span class="spacer"></span>
+      <button id="w-split" class="tiny" type="button" title="Neue Zeile beginnt mit diesem Wort">Zeile hier teilen</button>
+      <button id="w-insert" class="tiny" type="button">Wort danach einfügen</button>
+      <button id="w-delete" class="tiny danger" type="button">Wort löschen</button>
+      <button id="w-close" class="tiny ghost" type="button" title="Auswahl aufheben">✕</button>
+    </div>
+  </div>
+
+  <script type="module" src="/static/editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+{
+ "version": 1,
+ "language": "de",
+ "source": "demo",
+ "lines": [
+  {
+   "start": 4.8,
+   "end": 7.16,
+   "words": [
+    {
+     "text": "Bruder",
+     "start": 4.8,
+     "end": 5.96
+    },
+    {
+     "text": "Jakob,",
+     "start": 6.0,
+     "end": 7.16
+    }
+   ]
+  },
+  {
+   "start": 7.2,
+   "end": 9.56,
+   "words": [
+    {
+     "text": "Bruder",
+     "start": 7.2,
+     "end": 8.36
+    },
+    {
+     "text": "Jakob,",
+     "start": 8.4,
+     "end": 9.56
+    }
+   ]
+  },
+  {
+   "start": 9.6,
+   "end": 11.96,
+   "words": [
+    {
+     "text": "schläfst",
+     "start": 9.6,
+     "end": 10.16
+    },
+    {
+     "text": "du",
+     "start": 10.2,
+     "end": 10.76
+    },
+    {
+     "text": "noch?",
+     "start": 10.8,
+     "end": 11.96
+    }
+   ]
+  },
+  {
+   "start": 12.0,
+   "end": 14.36,
+   "words": [
+    {
+     "text": "schläfst",
+     "start": 12.0,
+     "end": 12.56
+    },
+    {
+     "text": "du",
+     "start": 12.6,
+     "end": 13.16
+    },
+    {
+     "text": "noch?",
+     "start": 13.2,
+     "end": 14.36
+    }
+   ]
+  },
+  {
+   "start": 14.4,
+   "end": 16.76,
+   "words": [
+    {
+     "text": "Hörst",
+     "start": 14.4,
+     "end": 14.66
+    },
+    {
+     "text": "du",
+     "start": 14.7,
+     "end": 14.96
+    },
+    {
+     "text": "nicht",
+     "start": 15.0,
+     "end": 15.26
+    },
+    {
+     "text": "die",
+     "start": 15.3,
+     "end": 15.56
+    },
+    {
+     "text": "Glocken?",
+     "start": 15.6,
+     "end": 16.76
+    }
+   ]
+  },
+  {
+   "start": 16.8,
+   "end": 19.16,
+   "words": [
+    {
+     "text": "Hörst",
+     "start": 16.8,
+     "end": 17.06
+    },
+    {
+     "text": "du",
+     "start": 17.1,
+     "end": 17.36
+    },
+    {
+     "text": "nicht",
+     "start": 17.4,
+     "end": 17.66
+    },
+    {
+     "text": "die",
+     "start": 17.7,
+     "end": 17.96
+    },
+    {
+     "text": "Glocken?",
+     "start": 18.0,
+     "end": 19.16
+    }
+   ]
+  },
+  {
+   "start": 19.2,
+   "end": 21.56,
+   "words": [
+    {
+     "text": "Ding,",
+     "start": 19.2,
+     "end": 19.76
+    },
+    {
+     "text": "dang,",
+     "start": 19.8,
+     "end": 20.36
+    },
+    {
+     "text": "dong.",
+     "start": 20.4,
+     "end": 21.56
+    }
+   ]
+  },
+  {
+   "start": 21.6,
+   "end": 23.96,
+   "words": [
+    {
+     "text": "Ding,",
+     "start": 21.6,
+     "end": 22.16
+    },
+    {
+     "text": "dang,",
+     "start": 22.2,
+     "end": 22.76
+    },
+    {
+     "text": "dong.",
+     "start": 22.8,
+     "end": 23.96
+    }
+   ]
+  },
+  {
+   "start": 28.8,
+   "end": 31.16,
+   "words": [
+    {
+     "text": "Frère",
+     "start": 28.8,
+     "end": 29.96
+    },
+    {
+     "text": "Jacques,",
+     "start": 30.0,
+     "end": 31.16
+    }
+   ]
+  },
+  {
+   "start": 31.2,
+   "end": 33.56,
+   "words": [
+    {
+     "text": "Frère",
+     "start": 31.2,
+     "end": 32.36
+    },
+    {
+     "text": "Jacques,",
+     "start": 32.4,
+     "end": 33.56
+    }
+   ]
+  },
+  {
+   "start": 33.6,
+   "end": 35.96,
+   "words": [
+    {
+     "text": "dormezvous?",
+     "start": 33.6,
+     "end": 35.96
+    }
+   ]
+  },
+  {
+   "start": 36.0,
+   "end": 38.36,
+   "words": [
+    {
+     "text": "dormezvous?",
+     "start": 36.0,
+     "end": 38.36
+    }
+   ]
+  },
+  {
+   "start": 38.4,
+   "end": 40.76,
+   "words": [
+    {
+     "text": "Sonnez",
+     "start": 38.4,
+     "end": 38.96
+    },
+    {
+     "text": "les",
+     "start": 39.0,
+     "end": 39.26
+    },
+    {
+     "text": "matines!",
+     "start": 39.3,
+     "end": 40.76
+    }
+   ]
+  },
+  {
+   "start": 40.8,
+   "end": 43.16,
+   "words": [
+    {
+     "text": "Sonnez",
+     "start": 40.8,
+     "end": 41.36
+    },
+    {
+     "text": "les",
+     "start": 41.4,
+     "end": 41.66
+    },
+    {
+     "text": "matines!",
+     "start": 41.7,
+     "end": 43.16
+    }
+   ]
+  },
+  {
+   "start": 43.2,
+   "end": 45.56,
+   "words": [
+    {
+     "text": "Ding,",
+     "start": 43.2,
+     "end": 43.76
+    },
+    {
+     "text": "daing,",
+     "start": 43.8,
+     "end": 44.36
+    },
+    {
+     "text": "dong.",
+     "start": 44.4,
+     "end": 45.56
+    }
+   ]
+  },
+  {
+   "start": 45.6,
+   "end": 47.96,
+   "words": [
+    {
+     "text": "Ding,",
+     "start": 45.6,
+     "end": 46.16
+    },
+    {
+     "text": "daing,",
+     "start": 46.2,
+     "end": 46.76
+    },
+    {
+     "text": "dong.",
+     "start": 46.8,
+     "end": 47.96
+    }
+   ]
+  }
+ ],
+ "demo": true
+}
